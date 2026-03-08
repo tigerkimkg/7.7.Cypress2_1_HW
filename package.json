@@ -1,0 +1,19 @@
+{
+  "name": "7.7.cypress2_1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Konstantin Kim",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run --record --key 59cb2181-f971-45bc-880a-842a47773cfe"
+  },
+  "devDependencies": {
+    "cypress": "^15.11.0",
+    "eslint": "^10.0.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "prettier": "^3.8.1"
+  }
+}

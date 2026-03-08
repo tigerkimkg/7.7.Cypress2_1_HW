@@ -1,0 +1,10 @@
+{
+    "days": "a.page-nav__day",
+    "choosenDay": "a.page-nav__day:nth-of-type(4)",
+    "movie": ".movie",
+    "toBook": ".acceptin-button",
+    "movieTitle": ".conf-step__movie-title",
+    "seanceTime": ".movie-seances__time",
+    "choosenSeat": ".buying-scheme__wrapper>:nth-child(1)>:nth-child(1)"
+}
+
